@@ -1,6 +1,4 @@
-<a href="https://github.com/johnnys7n?tab=repositories">
-  <img src="assets/profile.svg" width="100%" alt="Johnny Sin · ML / Research Engineer · Hello World — Explore my projects">
-</a>
+<img src="assets/profile.svg" width="100%" alt="Johnny Sin · ML / Research Engineer · Hello World">
 
 ## 👋 About Me
 
@@ -22,4 +20,4 @@ class Johnny:
 
 ## 🌐 Find Me Here
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/johnnysin/) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MzWo-cQAAAAJ&hl=en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/johnnysin/) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MzWo-cQAAAAJ&hl=en) [![Yelp](https://img.shields.io/badge/Yelp-D32323?style=for-the-badge&logo=yelp&logoColor=white)](https://www.yelp.com/user_details?userid=WUfglVIVWLnibvI7zX3noA)

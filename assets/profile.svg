@@ -1,246 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240">
   <title>Johnny Sin — ML / Research Engineer</title>
-  <desc>Hello World. A brain with organic folds on the left and a digital circuit on the right.</desc>
+  <desc>Hello World. Mint brain folds and lavender circuits linked by moving pulses.</desc>
   <style>
-    text { font-family: Menlo, "SFMono-Regular", Consolas, "Liberation Mono", monospace }
+    text { font-family: Menlo, Consolas, "Liberation Mono", monospace }
     @media (max-width: 540px) {
-      .role { font-size: 25px; letter-spacing: 1px }
-      .prompt { transform: translate(55px, 260px) scale(1.16) }
-      .project { transform: translate(336px, 223px) scale(1.22) }
+      .role { font-size: 24px; letter-spacing: 1px }
+      .prompt { transform: translate(48px, 199px) scale(1.2) }
     }
     @media (prefers-reduced-motion: no-preference) {
       .reveal, .cursor { animation: type 6s steps(11) infinite }
       .blink { animation: blink 1.1s step-end infinite }
-      .fire { animation: fire 3.4s ease-in-out infinite }
-      .f1 { animation-delay: -2.25s }
-      .f2 { animation-delay: -1.125s }
-      .signal { animation: conduct 2.4s linear infinite }
-      .packets { animation: transmit 1.65s linear infinite }
-      .float { animation: float 6s ease-in-out alternate infinite }
-      .stream { animation: current 9s linear infinite }
-      .ripple { animation: ripple 7s ease-in-out alternate infinite }
-      .aura { animation: drift 8s ease-in-out alternate infinite }
-      .arrow { animation: nudge 4s ease-in-out infinite }
-      .orbit { animation: orbit 15s linear infinite }
-      .reverse { animation: orbit 22s linear infinite reverse }
-      .orbit .counter { animation: orbit 15s linear infinite reverse }
-      .reverse .counter { animation: orbit 22s linear infinite }
-      .stars { animation: shimmer 4s ease-in-out alternate infinite }
       @keyframes type {
         0%, 4%, 100% { transform: translateX(0) }
         31%, 89% { transform: translateX(176px) }
       }
       @keyframes blink { 50% { opacity: 0 } }
-      @keyframes fire {
-        0%, 55%, 100% { opacity: .45 }
-        23% { opacity: 1 }
-      }
-      @keyframes conduct { to { stroke-dashoffset: -115 } }
-      @keyframes transmit { to { stroke-dashoffset: -72 } }
-      @keyframes float { from { transform: translateY(6px) } to { transform: translateY(-6px) } }
-      @keyframes current { to { stroke-dashoffset: -640 } }
-      @keyframes ripple { from { transform: translate(-36px, -5px) } to { transform: translate(40px, 8px) } }
-      @keyframes drift { to { transform: translate(-165px, 35px) } }
-      @keyframes nudge { 0%, 65%, 100% {transform: translate(0)} 80% {transform: translate(3px,-3px)} }
-      @keyframes orbit { to { transform: rotate(360deg) } }
-      @keyframes shimmer { to { opacity: .4 } }
+      .pulse { animation: pulse 2.6s steps(24) infinite }
+      .out { animation-direction: reverse }
+      .core { animation: glow 2.4s steps(4) infinite alternate }
+      @keyframes pulse { to { stroke-dashoffset: 24 } }
+      @keyframes glow { to { opacity: .35 } }
     }
   </style>
   <defs>
-    <clipPath id="banner"><rect width="1000" height="310" rx="20"/></clipPath>
     <clipPath id="typing">
       <rect class="reveal" x="-176" y="-27" width="176" height="37" transform="translate(176)"/>
     </clipPath>
-    <linearGradient id="night" x2="1" y2=".4">
-      <stop stop-color="#0c1630"/><stop offset=".55" stop-color="#070f23"/><stop offset="1" stop-color="#170f30"/>
-    </linearGradient>
-    <radialGradient id="teal">
-      <stop stop-color="#086579" stop-opacity=".6"/><stop offset="1" stop-color="#034d72" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="purple">
-      <stop stop-color="#672ac6" stop-opacity=".6"/><stop offset="1" stop-color="#6222ba" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow">
-      <stop stop-color="white"/><stop offset=".18" stop-color="#a7ffff" stop-opacity=".8"/><stop offset="1" stop-color="#79d6ff" stop-opacity="0"/>
-    </radialGradient>
-    <g id="synapse">
-      <circle r="12" fill="url(#glow)"/><circle r="2.6" fill="#fff"/>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path fill="#263857" d="M9 9h2v2H9z"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="240" rx="14"/></clipPath>
+    <path id="hemisphere" d="M1 -16H2V-18H4V-20H8V-19H10V-18H13V-17H15V-15H16V-13H18V-12H19V-10H20V-8H22V-6H23V-3H24V3H23V7H22V9H20V12H19V13H17V15H16V17H14V18H10V19H8V20H4V19H2V17H1Z"/>
+    <path id="folds" d="M9 -18V-15H8V-14H6V-13H5V-10
+      M16 -13H13V-12H12V-8H11V-7H8
+      M20 -8H17V-7H16V-5H15V-4H12V-3H10V-1
+      M23 -3H20V-2H18V1H17V2H14V4
+      M1 -7H4V-6H5V-3H6V-2H7V1
+      M23 7H20V5H18V4H17
+      M20 11H18V10H16V9H13V8H12V6
+      M1 5H3V4H7V5H8V8H9V11H8V12H7V15
+      M16 16V14H15V13H12V12H11
+      M1 13H3V12H5"/>
+    <path id="traces" d="M6 -5V-10H4V-14 M9 -5V-16 M12 -5V-11H15
+      M15 -5V-8H18 M17 -3H20V-5 M17 0H22 M17 3H20V6
+      M15 5V9H17 M12 5V12H14 M9 5V15 M6 5V9H4V13
+      M5 -3H2 M5 0H1 M5 3H2"/>
+    <path id="leads" d="M22 -7H27V-8H28V-9H29V-10H30V-11H31V-12H35
+      M24 0H40 M23 7H27V8H28V9H29V10H30V11H31V12H35"/>
+    <g id="circuit" fill="none" stroke="currentColor">
+      <use href="#leads" opacity=".5"/>
+      <path d="M34 -13h2v2h-2zM39 -1h2v2h-2zM34 11h2v2h-2z"/>
     </g>
-    <g id="satellite">
-      <circle r="17" fill="url(#glow)"/><circle r="3.6" fill="white"/>
-    </g>
-    <path id="spark" d="M0 -7Q.6 -.6 6 0Q.6 .6 0 7Q-.6 .6 -6 0Q-.6 -.6 0 -7" fill="#dcfbff"/>
-    <linearGradient id="tissue" x1="0" y1="0" x2=".7" y2="1">
-      <stop stop-color="#278397"/><stop offset=".52" stop-color="#16607a"/><stop offset="1" stop-color="#17375c"/>
-    </linearGradient>
-    <linearGradient id="nerve" x2=".25" y2="1">
-      <stop stop-color="#9cffe1"/><stop offset=".55" stop-color="#54f8ec"/><stop offset="1" stop-color="#60bdff"/>
-    </linearGradient>
-    <linearGradient id="board" x2="1" y2="1">
-      <stop stop-color="#1c215b"/><stop offset="1" stop-color="#381751"/>
-    </linearGradient>
-    <linearGradient id="copper" x2="1" y2=".35">
-      <stop stop-color="#91a3ff"/><stop offset=".55" stop-color="#c092ff"/><stop offset="1" stop-color="#ff99ea"/>
-    </linearGradient>
-    <linearGradient id="wave">
-      <stop stop-color="#48d6fb"/><stop offset=".23" stop-color="#8385ff"/>
-      <stop offset=".61" stop-color="#60fff2"/><stop offset=".88" stop-color="#c597ff"/><stop offset="1" stop-color="#f19fea"/>
-    </linearGradient>
-    <radialGradient id="energy">
-      <stop stop-color="#ffe9ff"/><stop offset=".28" stop-color="#d591ff"/><stop offset="1" stop-color="#885bff" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.5"/>
-    </filter>
-    <path id="left" d="M-5 -98C-7 -121 -36 -128 -51 -110
-      Q-79 -114 -88 -87Q-111 -81 -115 -55Q-134 -44 -131 -22
-      Q-146 -3 -133 17Q-138 42 -117 56Q-117 78 -92 87
-      Q-85 111 -58 109C-39 129 -8 120 -5 98Z"/>
-    <path id="gyri" d="M-51 -110Q-62 -92 -42 -85T-30 -60
-      M-88 -87Q-63 -91 -68 -64T-47 -39
-      M-115 -55Q-93 -72 -86 -50T-63 -24Q-46 -24 -52 -8
-      M-131 -22Q-104 -41 -93 -20T-75 1Q-58 4 -67 22
-      M-5 -73Q-18 -66 -18 -50T-29 -21Q-45 -10 -26 3
-      M-5 19Q-13 4 -33 16T-42 48Q-32 63 -49 75T-58 109
-      M-133 17Q-118 29 -108 12T-86 10Q-80 15 -86 26
-      M-117 56Q-111 36 -85 42T-62 27
-      M-92 87Q-96 65 -77 63T-57 50
-      M-5 66Q-32 62 -31 91
-      M-42 48Q-33 33 -23 39"/>
-    <clipPath id="inside"><use href="#left"/></clipPath>
-    <path id="right" d="M5 -99L25 -119H46L57 -108H74L96 -86V-76L117 -55V-40L135 -22V-8L141 -2V16L131 26V42L114 59V72L94 92H82L65 109H53L42 120H24L5 101Z"/>
-    <path id="wires" d="M42 -21V-46L24 -64V-89L38 -103
-      M53 -21V-55L40 -68V-79
-      M64 -21V-83 M75 -21V-43L91 -59V-74
-      M86 -21V-31L103 -48
-      M86 -11H108L122 -25
-      M86 0H113 M86 11H118
-      M86 21H102L113 32
-      M75 21V31L99 55V67
-      M64 21V58L78 72
-      M53 21V79L39 93
-      M42 21V44L27 59V75
-      M42 11H22L6 27
-      M42 0H6 M42 -11H24L6 -29
-      M26 -39L6 -59 M5 50L24 31"/>
-    <g id="contact">
-      <circle r="4.2" stroke="#ddadff" stroke-width="2" fill="#372364"/>
-      <circle r="1.45" fill="white"/>
-    </g>
-    <g id="ribbon" fill="none">
-      <path id="strand" d="M-120 312 C96 230 212 341 495 305 C640 286 644 70 767 150 S915 225 1120 65"/>
-      <use href="#strand" y="6"/><use href="#strand" y="12"/>
-      <use href="#strand" y="18"/><use href="#strand" y="24"/>
-      <use href="#strand" y="30"/><use href="#strand" y="36"/>
-      <use href="#strand" y="42"/><use href="#strand" y="48"/>
-    </g>
+    <path id="port" d="M-1 -1h2v2h-2z"/>
   </defs>
-  <g clip-path="url(#banner)">
-    <rect width="1000" height="310" fill="url(#night)"/>
-    <ellipse class="aura" cx="655" cy="126" rx="292" ry="246" fill="url(#teal)"/>
-    <ellipse cx="875" cy="184" rx="250" ry="226" fill="url(#purple)"/>
-    <ellipse cx="12" cy="342" rx="390" ry="148" fill="url(#teal)" opacity=".45"/>
-    <g class="stars" stroke-linecap="round" stroke="#b1ddff">
-    <path stroke-width="1.1" opacity="0.24" d="M715 175h0M801 147h0M986 77h0M742 51h0M806 160h0M893 279h0M299 6h0M759 93h0M601 217h0M341 284h0M771 212h0M835 33h0M575 220h0M986 145h0M701 19h0M594 106h0M580 100h0M925 277h0M690 199h0M928 178h0M65 292h0M678 297h0M663 240h0M847 163h0M866 105h0M962 112h0M458 283h0M972 161h0M867 273h0M559 54h0M311 17h0M538 102h0M967 197h0M299 21h0M701 208h0M257 27h0M956 252h0M971 147h0M831 6h0"/>
-    <path stroke-width="1.6300000000000001" opacity="0.35" d="M541 21h0M135 21h0M824 284h0M23 27h0M545 215h0M117 23h0M921 84h0M819 225h0M667 275h0M919 45h0M903 202h0M835 276h0M689 10h0M648 284h0M85 297h0M774 18h0M710 176h0M846 158h0M806 125h0M157 21h0M902 1h0M346 305h0M729 48h0M700 225h0M616 146h0M743 297h0M111 1h0M813 103h0M566 303h0M385 9h0M266 293h0M645 140h0M669 200h0M591 98h0"/>
-    <path stroke-width="2.16" opacity="0.46" d="M720 189h0M659 7h0M791 232h0M782 10h0M975 53h0M274 308h0M963 305h0M800 128h0M706 94h0M966 50h0M938 22h0M948 308h0M936 188h0M524 5h0M728 82h0M570 294h0M903 173h0M545 115h0M986 185h0M290 10h0M958 184h0M712 234h0M818 107h0M695 273h0M922 162h0M710 219h0M640 80h0M677 188h0M990 272h0M543 38h0M332 299h0"/>
-    </g>
-    <g class="fire f1">
-      <use href="#spark" x="549" y="109"/><use href="#spark" x="912" y="244"/>
-      <use href="#spark" x="834" y="24"/><use href="#spark" x="622" y="260"/>
-    </g>
-    <g class="ripple" fill="none">
-      <use href="#ribbon" stroke="url(#wave)" stroke-width="1" opacity=".2"/>
-      <use href="#strand" class="stream" stroke="url(#wave)" stroke-width="2" opacity=".88" stroke-dasharray="30 290" y="18"/>
-      <use href="#strand" class="stream" stroke="#affbff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="2 318" style="animation-delay: -.42s" y="18"/>
-    </g>
-    <!-- Satellite paths around the cortex -->
-    <g transform="translate(758 155)">
-      <g transform="rotate(19) scale(1 .39)">
-        <circle r="228" fill="none" stroke="#b8a2ff" stroke-width="1.75" opacity=".48"/>
-        <g class="reverse">
-          <g transform="translate(228)"><g class="counter"><use href="#satellite" transform="scale(1 2.56)"/></g></g>
-        </g>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="240" fill="#0c1426"/>
+    <rect x="520" width="440" height="240" fill="url(#grid)"/>
+    <g transform="translate(740 120) scale(5)" shape-rendering="crispEdges" stroke-linecap="square">
+      <g transform="scale(-1 1)" color="#64e7d0">
+        <use href="#circuit"/>
+        <use href="#leads" class="pulse" fill="none" stroke="#afffed" stroke-dasharray="1 23"/>
+        <use href="#hemisphere" stroke="#77f6d8" fill="#103042"/>
+        <use href="#folds" stroke="#66e8ce" fill="none"/>
+        <use href="#folds" class="core" stroke="#d1fff0" fill="none" stroke-dasharray="1 14" stroke-dashoffset="-5"/>
       </g>
-      <g transform="rotate(-21) scale(1 .31)">
-        <circle r="230" fill="none" stroke="#81f1ff" stroke-width="1.8" opacity=".55"/>
-        <g class="orbit">
-          <g transform="translate(-230)"><g class="counter"><use href="#satellite" transform="scale(1 3.22)"/></g></g>
+      <g color="#af91fc">
+        <use href="#circuit"/>
+        <use href="#leads" class="pulse out" fill="none" stroke="#eadfff" stroke-dasharray="1 23"/>
+        <use href="#hemisphere" stroke="#b394ff" fill="#241e43"/>
+        <use href="#traces" fill="none" stroke="#977ae4"/>
+        <g fill="#cbb8ff">
+          <use href="#port" x="4" y="-14"/><use href="#port" x="9" y="-16"/>
+          <use href="#port" x="15" y="-11"/><use href="#port" x="18" y="-8"/>
+          <use href="#port" x="20" y="-5"/><use href="#port" x="22"/>
+          <use href="#port" x="20" y="6"/><use href="#port" x="17" y="9"/>
+          <use href="#port" x="14" y="12"/><use href="#port" x="9" y="15"/>
+          <use href="#port" x="4" y="13"/>
         </g>
+        <rect x="5" y="-5" width="12" height="10" fill="#352760" stroke="#be9eff"/>
+        <path class="core" fill="#c5acff" d="M7 -3h3v2H7zM12 -3h3v2h-3zM7 1h3v2H7zM12 1h3v2h-3z"/>
       </g>
     </g>
-    <!-- The two halves share a center line and move together. -->
-    <g transform="translate(758 155)" stroke-linecap="round" stroke-linejoin="round">
-      <g class="float">
-        <use href="#left" fill="url(#tissue)" stroke="url(#nerve)" stroke-width="3"/>
-        <g clip-path="url(#inside)" fill="none">
-          <g filter="url(#soft)">
-            <use href="#gyri" stroke="#041731" stroke-width="12"/>
-            <use href="#left" stroke="#4fffea" stroke-width="10"/>
-            <use href="#gyri" y="5" stroke="url(#nerve)" stroke-width="5" opacity=".85"/>
-          </g>
-          <use href="#gyri" stroke="#082642" stroke-width="5"/>
-          <use href="#gyri" stroke="url(#nerve)" stroke-width="2.2"/>
-          <path stroke="#aefffc" stroke-width="1.6" opacity=".72"
-                d="M-100 -49Q-92 -47 -95 -36M-61 -57Q-53 -48 -45 -51
-                   M-42 -104Q-30 -115 -19 -100M-83 -15Q-74 -9 -66 -14
-                   M-121 3Q-117 -13 -108 -11M-96 30Q-102 36 -111 33
-                   M-77 86Q-67 91 -63 78M-22 84Q-18 93 -27 104"/>
-          <use href="#gyri" class="signal" stroke="#efffff" stroke-width="3.4" stroke-dasharray="9 106"/>
-        </g>
-        <g class="fire">
-          <use href="#synapse" x="-86" y="-50"/><use href="#synapse" x="-42" y="48"/>
-          <use href="#synapse" x="-108" y="12"/>
-        </g>
-        <g class="fire f1">
-          <use href="#synapse" x="-68" y="-64"/><use href="#synapse" x="-31" y="91"/>
-          <use href="#synapse" x="-75" y="1"/>
-        </g>
-        <use href="#right" fill="url(#board)" stroke="url(#copper)" stroke-width="3"/>
-        <g fill="none">
-          <use href="#wires" stroke="url(#copper)" stroke-width="4" opacity=".8" filter="url(#soft)"/>
-          <use href="#wires" stroke="url(#copper)" stroke-width="2.2"/>
-          <use href="#wires" class="packets" stroke="#fffaff" stroke-width="3.3" stroke-dasharray="6 66"/>
-        </g>
-        <use href="#contact" x="38" y="-103"/><use href="#contact" x="40" y="-79"/>
-        <use href="#contact" x="64" y="-83"/><use href="#contact" x="91" y="-74"/>
-        <use href="#contact" x="103" y="-48"/><use href="#contact" x="122" y="-25"/>
-        <use href="#contact" x="113"/><use href="#contact" x="118" y="11"/>
-        <use href="#contact" x="113" y="32"/><use href="#contact" x="99" y="67"/>
-        <use href="#contact" x="78" y="72"/><use href="#contact" x="39" y="93"/>
-        <use href="#contact" x="27" y="75"/><use href="#contact" x="24" y="31"/>
-        <use href="#contact" x="26" y="-39"/>
-        <g transform="translate(64 0)">
-          <rect x="-23" y="-23" width="46" height="46" rx="5" fill="#291852" stroke="#ebc0ff" stroke-width="2.6"/>
-          <rect x="-16" y="-16" width="32" height="32" rx="2" fill="#904ff9" stroke="#f2c7ff"/>
-          <circle class="fire f2" r="36" fill="url(#energy)"/>
-          <path d="M-8 -8H-1V-1H-8Z M1 -8H8V-1H1Z M-8 1H-1V8H-8Z M1 1H8V8H1Z" fill="white"/>
-        </g>
-        <g class="fire f1">
-          <circle cx="64" cy="-83" r="13" fill="url(#energy)"/>
-          <circle cx="113" cy="32" r="13" fill="url(#energy)"/>
-          <circle cx="39" cy="93" r="13" fill="url(#energy)"/>
-        </g>
-      </g>
-    </g>
-    <text x="50" y="177" fill="#f5f8ff" font-size="79" font-weight="700" textLength="454" lengthAdjust="spacingAndGlyphs">Johnny <tspan fill="#90efff">Sin</tspan></text>
-    <g transform="translate(55 61)">
-      <path d="M0 0L9 -17M9 0L18 -17" stroke="#65f7da" stroke-width="3.6"/>
-      <text class="role" x="32" fill="#8ff6e3" font-size="20" font-weight="600" letter-spacing="2.2">ML / RESEARCH ENGINEER</text>
-    </g>
-    <g class="prompt" transform="translate(55 260)">
-      <path d="M2 -19L14 -10 2 -1" fill="none" stroke="#a996ff" stroke-width="4"/>
-      <g transform="translate(30)">
-        <text font-weight="500" fill="#9affe6" clip-path="url(#typing)" font-size="26" textLength="176" lengthAdjust="spacingAndGlyphs">Hello World</text>
+    <text class="role" x="48" y="51" fill="#88f6de" font-size="19" letter-spacing="2.5">ML / RESEARCH ENGINEER</text>
+    <text x="43" y="136" font-size="77" font-weight="700" textLength="443" lengthAdjust="spacingAndGlyphs" fill="#f4f7ff">Johnny Sin</text>
+    <g class="prompt" transform="translate(48 199)">
+      <path d="M2 -18L17 -10 2 -2" fill="none" stroke="#ae92ff" stroke-width="3.5"/>
+      <g transform="translate(32)">
+        <text fill="#82fbe3" clip-path="url(#typing)" font-size="26" textLength="176" lengthAdjust="spacingAndGlyphs">Hello World</text>
         <g class="cursor" transform="translate(176)">
-          <rect class="blink" x="3" y="-22" width="10" height="26" fill="#7dffe3"/>
+          <rect class="blink" x="3" y="-22" width="9" height="26" fill="#7dffe3"/>
         </g>
       </g>
-    </g>
-    <g class="project" transform="translate(343 228)">
-      <rect width="152" height="45" rx="22.5" fill="#14203c" stroke="#657ba8"/>
-      <text x="19" y="29" font-size="19" fill="#eef1ff">Projects</text>
-      <path class="arrow" d="M120 29L133 16M121 16H133V28" stroke="#9affe6" stroke-width="2.3" fill="none"/>
     </g>
   </g>
 </svg>
