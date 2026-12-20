@@ -10,20 +10,27 @@ class Johnny:
     focus = ["AI safety", "Post-training Alignment"]
 
     languages = ["Python", "Scala", "SQL"]
-    tools = ["Spark", "GRPC", "Kafka", "REST", "CI/CD", "git". "MLFlow", "Flyte"]
+    tools = ["Spark", "gRPC", "Kafka", "REST", "CI/CD", "git", "MLflow", "Flyte"]
     ai_skills = [
       "Agent Systems", "LLM Evaluations", "Algorithmic Fairness",
-      "Model Aligment", "Optimizations", "Building Agent Harnesses",
+      "Model Alignment", "Optimizations", "Building Agent Harnesses",
       "Reinforcement Learning", "Fine Tuning", "Retrieval and Memory"
       ]
 ```
-### ♟️ Learning about AI while Having Fun!
 
-Post-training LLMs for alignment is a big passion of mine and one of the main technique is something called [Reinforcement Learning (RL)](https://ieeexplore.ieee.org/document/6313077) which has been around for a LONG time. Since this growing field is truly important to the capabilities of frontier models, it's important to learn what it means for a model to be learning. Now I'm sure those of you with pets know what it's like to train your pet, and this Psychology concept of [classical vs operant conditioning](https://www.simplypsychology.com/articles/classical-vs-operant-conditioning) is very similar here...essentially reinforcing certain behavior...heck I'm sure you have been conditioned yourself growing up! Anyway, this everyday natural phenomena has been mathematically formulated to teach artificial intelligence a mode to continuously improve and here you'll have the chance to play against AI see how it changes - you can even use it to teach you how to play chess!
+### ♟️ Learning about AI while having fun!
+
+One of my favorite parts of post-training LLMs for alignment is figuring out what they actually learn from feedback. **Reinforcement learning (RL)** has been around for a LONG time. If you’ve ever taught a dog to sit for a treat, you’ve seen a related idea from psychology called [operant conditioning](https://www.simplypsychology.org/classical-vs-operant-conditioning.html). Heck, if your dog drops a toy in your lap and you immediately stop working to play fetch, who trained whom? 😅
+
+I built **NeuroChess** so you can see two kinds of learning in one game. [Maia-2](https://arxiv.org/abs/2409.20553) learned to predict human moves by studying games people played. That’s **supervised learning**. Maia stays fixed while you play.
+
+So where’s the RL? In Adaptive mode, [a separate algorithm called REINFORCE](https://github.com/johnnys7n/rlchess#how-does-it-learn) uses your game results to adjust how often Black picks each of Maia’s top three replies to your first move.
+
+Play a game, then click **Inside the AI** to see what changed. A little rusty? Hit **Hint** and see what Maia suggests!
 
 [![Play NeuroChess](assets/neurochess.svg)](https://johnnys7n.github.io/rlchess/)
 
-[Reinforcement Learning: An Introduction](https://ieeexplore.ieee.org/document/712192) is a great book and I very much enjoyed reading this!
+If you’re curious about the math, I really enjoyed Sutton and Barto’s [Reinforcement Learning: An Introduction](https://mitpress.mit.edu/9780262039246/reinforcement-learning/).
 
 ## 🌐 Find Me Here
 
