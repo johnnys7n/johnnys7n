@@ -17,10 +17,13 @@ class Johnny:
       "Reinforcement Learning", "Fine Tuning", "Retrieval and Memory"
       ]
 ```
+### ♟️ Learning about AI while Having Fun!
+
+Post-training LLMs for alignment is a big passion of mine and one of the main technique is something called [Reinforcement Learning (RL)](https://ieeexplore.ieee.org/document/6313077) which has been around for a LONG time. Since this growing field is truly important to the capabilities of frontier models, it's important to learn what it means for a model to be learning. Now I'm sure those of you with pets know what it's like to train your pet, and this Psychology concept of [classical vs operant conditioning](https://www.simplypsychology.com/articles/classical-vs-operant-conditioning) is very similar here...essentially reinforcing certain behavior...heck I'm sure you have been conditioned yourself growing up! Anyway, this everyday natural phenomena has been mathematically formulated to teach artificial intelligence a mode to continuously improve and here you'll have the chance to play against AI see how it changes - you can even use it to teach you how to play chess!
 
 [![Play NeuroChess](assets/neurochess.svg)](https://johnnys7n.github.io/rlchess/)
 
-Play White against Maia-2, then [see how reinforcement learning changes its opening moves](https://github.com/johnnys7n/rlchess#how-does-it-learn).
+[Reinforcement Learning: An Introduction](https://ieeexplore.ieee.org/document/712192) is a great book and I very much enjoyed reading this!
 
 ## 🌐 Find Me Here
 
