@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 52" width="262" height="52">
+  <title>Play NeuroChess</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #knight { animation: jump 3.2s steps(3) infinite }
+      #arrow { animation: nudge 1.6s steps(2) infinite }
+      @keyframes jump { 0%,65%,100% {transform:translateY(0)} 80% {transform:translateY(-4px)} }
+      @keyframes nudge { 50% {transform:translateX(4px)} }
+    }
+  </style>
+  <path fill="#9371ea" d="M6 3H256V9H262V46H256V52H6V46H0V9H6Z"/>
+  <path fill="#191632" stroke="#bda5ff" stroke-width="2" d="M7 1H255V7H261V41H255V47H7V41H1V7H7Z"/>
+  <g id="knight">
+    <g transform="translate(10 8) scale(2)">
+      <path fill="#74f7d7" d="M5 1H7V2H10V3H12V5H13V7H14V12H15V15H3V12H5V11H6V10H8V8H6V9H3V8H1V7H2V6H3V5H4V4H5Z"/>
+      <path fill="#1f1b43" d="M5 5H7V6H5ZM4 12H14V13H4Z"/>
+    </g>
+  </g>
+  <text font-family="Menlo,Consolas,monospace" font-size="17" font-weight="bold" fill="#faf7ff" x="55" y="30" textLength="153" lengthAdjust="spacingAndGlyphs">Play NeuroChess</text>
+  <path id="arrow" fill="#74f7d7" d="M226 16H230V19H234V22H238V26H234V29H230V32H226V28H230V26H222V22H230V20H226Z"/>
+</svg>
