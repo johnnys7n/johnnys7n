@@ -16,6 +16,6 @@ class Johnny:
     ai_skills = ["Agent Systems", "LLM Evaluations", "Algorithmic Fairness", "LLM Post-Training", "Optimizations"]
 ```
 
-## 🌐 Socials
+## 🌐 Find Me Here
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/johnnysin/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/johnnysin/) [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=MzWo-cQAAAAJ&hl=en)
