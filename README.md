@@ -1,4 +1,6 @@
-<img src="assets/profile.svg" width="100%" alt="Johnny Sin · ML / Research Engineer · Hello World · Animated brain with circuitry">
+<a href="https://github.com/johnnys7n?tab=repositories">
+  <img src="assets/profile.svg" width="100%" alt="Johnny Sin · ML / Research Engineer · Hello World — Explore my projects">
+</a>
 
 ## 👋 About Me
 
@@ -14,6 +16,6 @@ class Johnny:
     ai_skills = ["Agent Systems", "LLM Evaluations", "Algorithmic Fairness", "LLM Post-Training", "Optimizations"]
 ```
 
-## Socials
+## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/johnnysin/)
